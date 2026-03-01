@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+button {
+    border-radius: 10px;
+    height: 45px;
+    width: 45px;
+}
+
+.score {
+    background-color: black;
+}
+
+#home-score, #guest-score {
+    color: white;
+    padding: 0 50% 0 50%;
+}
+
+.reset {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#reset-button {
+    width: 150px;
+}
